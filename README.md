@@ -21,37 +21,38 @@ text
 
 literate-disco/
 │
-├── 📁 01_basics/
+├── 01_basics/
 │   ├── variables.py
 │   ├── data_types.py
 │   └── operators.py
 │
-├── 📁 02_control_flow/
+├── 02_control_flow/
 │   ├── if_else.py
 │   ├── for_loop.py
 │   └── while_loop.py
 │
-├── 📁 03_data_structures/
+├── 03_data_structures/
 │   ├── lists.py
 │   ├── tuples.py
 │   ├── sets.py
 │   └── dictionaries.py
 │
-├── 📁 04_functions/
+├── 04_functions/
 │   ├── functions.py
 │   └── recursion.py
 │
-├── 📁 05_oop/
+├── 05_oop/
 │   ├── classes_objects.py
 │   └── inheritance.py
 │
-├── 📁 06_file_handling/
+├── 06_file_handling/
 │   └── file_operations.py
 │
-├── 📁 07_projects/
+├── 07_projects/
 │   └── mini_projects.py
 │
-└── 📄 README.md
+└── README.md
+
 
 
 🎯 Goal
