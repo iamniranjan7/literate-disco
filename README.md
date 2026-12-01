@@ -1,67 +1,63 @@
-Python Practice 🐍
+<div align="center">
 
-Welcome to my Python Practice repository!
+# 🐍 Python Practice
 
-This repository contains my Python practice programs, coding exercises, and small projects as I learn and improve my Python programming skills.
+**My journey of learning Python, one program at a time.**
 
-📚 Topics Covered
-Python Basics
-Variables and Data Types
-Conditional Statements
-Loops
-Functions
-Lists, Tuples, Sets, and Dictionaries
-Strings
-Object-Oriented Programming (OOP)
-File Handling
-Exception Handling
-Problem Solving
-📂 Repository Structure
-text
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Learning-brightgreen?style=for-the-badge)
+![Updated](https://img.shields.io/badge/Updated-Regularly-orange?style=for-the-badge)
 
-📚 Topics Covered
-Python Basics
-Variables and Data Types
-Conditional Statements
-Loops
-Functions
-Lists, Tuples, Sets, and Dictionaries
-Strings
-Object-Oriented Programming (OOP)
-File Handling
-Exception Handling
-Problem Solving
+</div>
 
+---
 
+## 👋 About
 
-🎯 Goal
-Build strong Python fundamentals.
-Practice coding regularly.
-Improve logical thinking and problem-solving.
-Create small projects using Python.
-🛠️ Language
-Python 3
-🚀 Getting Started
+This repo is my Python playground: practice programs, coding exercises and small projects I build while sharpening my skills.
 
-Clone this repository:
+## 📚 Topics Covered
 
-bash
+| Basics | Data Structures | Advanced |
+|:--|:--|:--|
+| ✅ Variables & Data Types | ✅ Lists | ✅ OOP |
+| ✅ Conditional Statements | ✅ Tuples | ✅ File Handling |
+| ✅ Loops | ✅ Sets | ✅ Exception Handling |
+| ✅ Functions | ✅ Dictionaries | ✅ Problem Solving |
+| ✅ Strings | | |
+
+## 🎯 Goals
+
+- 💪 Build strong Python fundamentals
+- 📅 Practice coding regularly
+- 🧠 Improve logical thinking and problem solving
+- 🛠️ Create small, useful projects
+
+## 🚀 Getting Started
+
+```bash
+# 1. Clone the repository
 git clone https://github.com/iamniranjan7/literate-disco.git
 
-
-Navigate to the project folder:
-
-bash
+# 2. Move into the folder
 cd literate-disco
 
-
-Run a Python file:
-
-bash
+# 3. Run any program
 python filename.py
+```
 
-📈 Progress
+> **Requirement:** Python 3.x installed on your machine.
 
-This repository will be updated regularly as I learn new concepts and solve more Python problems.
+## 📈 Progress
 
-Happy Coding! 💻
+This repository grows as I learn. New concepts and solved problems are added regularly, so check back often!
+
+---
+
+<div align="center">
+
+⭐ **If you find this helpful, consider giving it a star!** ⭐
+
+Made with ❤️ and Python by [Niranjan](https://github.com/iamniranjan7)
+
+</div>
