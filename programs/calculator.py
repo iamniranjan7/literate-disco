@@ -28,23 +28,26 @@
 
 
 
-def calculator(num1, num2, op):
-    if op == "+":
-        print(num1 + num2)
-    elif op == "-":
-        print(num1 - num2)
-    elif op == "*":
-        print(num1 * num2)
-    elif op == "/":
-        if num2 == 0:
-            print("Cannot divide by zero")
-        else:
-            print(num1 / num2)
-    else:
-        print("Please enter a valid operation (+, -, *, /)")
+# def calculator(num1, num2, op):
+#     if op == "+":
+#         print(num1 + num2)
+#     elif op == "-":
+#         print(num1 - num2)
+#     elif op == "*":
+#         print(num1 * num2)
+#     elif op == "/":
+#         if num2 == 0:
+#             print("Cannot divide by zero")
+#         else:
+#             print(num1 / num2)
+#     else:
+#         print("Please enter a valid operation (+, -, *, /)")
 
-num1 = float(input("Enter the first number: "))
-op = input("Select the operation (+, -, *, /): ")
-num2 = float(input("Enter the second number: "))
+# num1 = float(input("Enter the first number: "))
+# op = input("Select the operation (+, -, *, /): ")
+# num2 = float(input("Enter the second number: "))
 
-calculator(num1, num2, op)
+# calculator(num1, num2, op)
+
+
+
